@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Hospital_Management_Project">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/Hospital_Management_Project.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
